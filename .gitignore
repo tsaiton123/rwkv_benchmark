@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Models and Large Files
+models/
+*.bin
+*.pth
+*.gguf
+
+# Results and Plots
+results.csv
+plots/
+
+# Submodules/Dependencies (if they should be ignored or managed separately)
+# llama.cpp/
+# rwkv.cpp/
+
+# Misc
+.DS_Store
